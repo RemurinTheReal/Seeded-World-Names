@@ -1,0 +1,6 @@
+The ${adjective} ${location} of ${noun}
+${adjective} ${location} of ${noun}
+The ${adjective} ${location}
+${adjective} ${location}
+The ${location} of ${noun}
+${location} of ${noun}
